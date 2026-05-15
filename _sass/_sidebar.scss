@@ -130,6 +130,16 @@
   }
 }
 
+.author__last-updated {
+  margin: 6px 0 0;
+  padding-top: 6px;
+  border-top: 1px solid $lighter-gray;
+  color: $gray;
+  font-size: $type-size-7;
+  line-height: 1.4;
+  white-space: normal;
+}
+
 .author__urls-wrapper {
   position: relative;
   display: table-cell;
