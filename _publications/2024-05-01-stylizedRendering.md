@@ -18,7 +18,7 @@ As estimating functions of expectation can be challenging, especially recursive 
 We then use this toolkit to construct a complete estimator for the proposed recursive formulation, and implement a sampling algorithm that is both conceptually simple and leverages many of the components of an ordinary path tracer.
 To demonstrate the practicality of the proposed method we showcase how it captures several existing stylizations like color mapping, cel shading, and cross-hatching, fuses NPR and PBR visuals, and allows us to explore visuals that were previously challenging under existing formulations.
 
-[Accepted Version](/files/stylizedRendering.pdf)
+[Accepted Version](https://media.githubusercontent.com/media/Potla1995/potla1995.github.io/refs/heads/master/files/stylizedRendering.pdf)
 
-[Supplemental Material](/files/stylizedRenderingSupplemental.pdf)
+[Supplemental Material](https://media.githubusercontent.com/media/Potla1995/potla1995.github.io/refs/heads/master/files/stylizedRenderingSupplemental.pdf)
 

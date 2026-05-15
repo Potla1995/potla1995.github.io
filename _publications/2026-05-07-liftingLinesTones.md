@@ -25,6 +25,6 @@ For tone-based styles, such as hatching and halftone, we propose a canonical lif
 Its locally invertible approximation enables evaluation of image-space tone fields at arbitrary path vertices while preserving image-space structure under complex light transport.
 Both methods are implemented as ordinary style functions under the SRE and work with existing estimation and sampling strategies; demonstrating how image-space structure can be preserved within path-space rendering, enabling a broader class of expressive, physically-grounded NPR styles.
 
-[Author's version](/files/lifting.pdf)
+[Author's version](https://media.githubusercontent.com/media/Potla1995/potla1995.github.io/refs/heads/master/files/lifting.pdf)
 
-[Supplemental](/files/lifting_supp.pdf)
+[Supplemental](https://media.githubusercontent.com/media/Potla1995/potla1995.github.io/refs/heads/master/files/lifting_supp.pdf)
